@@ -37,7 +37,7 @@ This project is developed to monitor the health of bridges using a dashboard, se
 4. Run the Python programs separately if required.
 
 ## Project Team
-College Major Project.
+self enhancement project.
 
 ## Purpose
 This project is developed for educational purposes.
